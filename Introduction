@@ -1,0 +1,64 @@
+# Chapter 1: Introduction to Web Development and the MEAN Stack
+
+## 1. Web Development Overview
+
+Web development is the process of building websites and web applications that run on the internet using browsers.
+
+### Types of Web Development
+
+* **Frontend Development**: User interface (HTML, CSS, JavaScript)
+* **Backend Development**: Server-side logic (Node.js, databases)
+* **Full Stack Development**: Both frontend and backend
+
+### Example
+
+* Frontend: Login form using HTML & CSS
+* Backend: API that verifies login data
+
+**Short Note**: Web development connects users and servers through the internet.
+
+---
+
+## 2. Introduction to MEAN Stack
+
+MEAN is a full-stack JavaScript framework used to build dynamic web applications.
+
+### Components of MEAN Stack
+
+* **MongoDB** – Database
+* **Express.js** – Web framework for Node.js
+* **Angular** – Frontend framework
+* **Node.js** – JavaScript runtime
+
+### Working Flow
+
+Angular → Express → Node.js → MongoDB
+
+### Advantages
+
+* Uses only JavaScript
+* Fast development
+* Scalable
+
+**Short Note**: MEAN stack uses JavaScript from frontend to backend.
+
+---
+
+## 3. Setting Up Development Environment
+
+### Required Software
+
+* Node.js
+* npm
+* MongoDB
+* VS Code
+
+### Basic Commands
+
+```bash
+node -v
+npm -v
+npm init
+```
+
+**Short Note**: Node.js allows JavaScript to run outside the browser.
